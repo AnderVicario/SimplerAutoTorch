@@ -1,6 +1,6 @@
 # SimplerAutoTorch
 
-**SimplerAutoTorch** is a lightweight, client-side, mixin-free Fabric mod for Minecraft 26.4+ that automatically places torches when the light level drops below a configurable threshold. It works in both singleplayer and multiplayer servers with no server-side installation required.
+**SimplerAutoTorch** is a lightweight, client-side, mixin-free Fabric mod for Minecraft 26.3 that automatically places torches when the light level drops below a configurable threshold. It works in both singleplayer and multiplayer servers with no server-side installation required.
 
 ## Features
 
@@ -37,8 +37,8 @@ Configuration is automatically saved to `config/simplerautotorch.json`.
 
 ## Requirements
 
-- **Minecraft**: `26.4+`
-- **Fabric Loader**: `>= 0.20.1`
+- **Minecraft**: `26.3.x`
+- **Fabric Loader**: `>= 0.19.5`
 - **Fabric API**
 - **Java**: `25+`
 - **Optional**: [Mod Menu](https://modrinth.com/mod/modmenu)
