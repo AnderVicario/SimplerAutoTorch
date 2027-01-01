@@ -3,10 +3,15 @@
 	"id": "simplerautotorch",
 	"version": "${version}",
 	"name": "SimplerAutoTorch",
-	"description": "Automatically places torches on the floor when light level drops below a configurable threshold.",
+	"description": "Lightweight client-side Fabric mod that automatically places torches when light drops below a configurable level.",
 	"authors": [
 		"avicario"
 	],
+	"contact": {
+		"homepage": "https://github.com/AnderVicario/SimplerAutoTorch",
+		"sources": "https://github.com/AnderVicario/SimplerAutoTorch",
+		"issues": "https://github.com/AnderVicario/SimplerAutoTorch/issues"
+	},
 	"license": "unlicense",
 	"icon": "assets/simplerautotorch/icon.png",
 	"environment": "client",
