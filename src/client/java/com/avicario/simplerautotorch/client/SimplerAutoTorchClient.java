@@ -17,7 +17,6 @@ import net.minecraft.world.InteractionResult;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.item.component.SwingAnimation;
 import net.minecraft.world.level.LightLayer;
 import net.minecraft.world.level.block.AnvilBlock;
 import net.minecraft.world.level.block.BedBlock;
@@ -184,8 +183,8 @@ public class SimplerAutoTorchClient implements ClientModInitializer {
 	) {
 		InteractionResult result = gameMode.useItemOn(player, hand, hit);
 		if (result instanceof InteractionResult.Success success) {
-			if (success.shouldSwing()) {
-				player.swing(hand, SwingAnimation.DEFAULT, false);
+			if (success.swingSource() != InteractionResult.SwingSource.NONE) {
+				player.swing(hand);
 			}
 			return true;
 		}
