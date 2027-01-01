@@ -1,0 +1,16 @@
+{
+	"key.category.simplerautotorch.general": "SimplerAutoTorch",
+	"key.simplerautotorch.open_config": "Abrir configuración",
+	"screen.simplerautotorch.title": "SimplerAutoTorch",
+	"option.simplerautotorch.enabled": "Auto Antorcha",
+	"option.simplerautotorch.allow_off_hand": "Mano secundaria",
+	"option.simplerautotorch.allow_main_hand": "Mano principal",
+	"option.simplerautotorch.placement_mode": "Colocación",
+	"option.simplerautotorch.placement_mode.floor": "Suelo",
+	"option.simplerautotorch.placement_mode.wall": "Pared",
+	"option.simplerautotorch.placement_mode.both": "Suelo y pared",
+	"option.simplerautotorch.light_mode": "Modo de luz",
+	"option.simplerautotorch.light_mode.total": "Total",
+	"option.simplerautotorch.light_mode.block": "Solo bloque",
+	"option.simplerautotorch.light_threshold": "Nivel de luz: < %s"
+}

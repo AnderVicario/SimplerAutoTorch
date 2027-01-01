@@ -1,0 +1,16 @@
+{
+	"key.category.simplerautotorch.general": "SimplerAutoTorch",
+	"key.simplerautotorch.open_config": "Open Config",
+	"screen.simplerautotorch.title": "SimplerAutoTorch",
+	"option.simplerautotorch.enabled": "Auto Torch",
+	"option.simplerautotorch.allow_off_hand": "Secondary Hand",
+	"option.simplerautotorch.allow_main_hand": "Main Hand",
+	"option.simplerautotorch.placement_mode": "Placement",
+	"option.simplerautotorch.placement_mode.floor": "Floor",
+	"option.simplerautotorch.placement_mode.wall": "Wall",
+	"option.simplerautotorch.placement_mode.both": "Floor & Wall",
+	"option.simplerautotorch.light_mode": "Light Mode",
+	"option.simplerautotorch.light_mode.total": "Total",
+	"option.simplerautotorch.light_mode.block": "Block Only",
+	"option.simplerautotorch.light_threshold": "Light Level: < %s"
+}

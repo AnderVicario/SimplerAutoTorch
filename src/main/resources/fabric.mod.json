@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "simplerautotorch",
+	"version": "${version}",
+	"name": "SimplerAutoTorch",
+	"description": "Automatically places torches on the floor when light level drops below a configurable threshold.",
+	"authors": [
+		"avicario"
+	],
+	"license": "unlicense",
+	"icon": "assets/simplerautotorch/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.avicario.simplerautotorch.client.SimplerAutoTorchClient"
+		],
+		"modmenu": [
+			"com.avicario.simplerautotorch.client.ModMenuIntegration"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": ">=26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
